@@ -7,10 +7,10 @@ import { socialLinks } from '../constants';
 import MagneticButton from './MagneticButton';
 
 const roles = [
-  'Frontend Developer',
-  'React Specialist',
-  'UI Engineer',
-  'Problem Solver',
+  'AI Product Engineer',
+  'Full-Stack Developer',
+  'Agentic AI Builder',
+  'React & React Native Engineer',
 ];
 
 const useTypingEffect = (words, typingSpeed = 100, deletingSpeed = 60, pauseTime = 2000) => {

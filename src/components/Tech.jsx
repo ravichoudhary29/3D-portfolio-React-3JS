@@ -23,13 +23,15 @@ const useIsMobile = () => {
 const skillLevels = {
   'React JS': 95, 'TypeScript': 90, 'Next JS': 88, 'JavaScript': 95,
   'Tailwind CSS': 92, 'Redux Toolkit': 85, 'Three JS': 70,
-  'HTML 5': 98, 'CSS 3': 95, 'Node JS': 75, 'Git': 90, 'Figma': 80, 'Stripe': 72,
+  'HTML 5': 98, 'CSS 3': 95, 'Node JS': 75,
+  'React Native': 85, 'Python': 80, 'FastAPI': 82, 'PostgreSQL': 75, 'Git': 90, 'Figma': 80, 'Stripe': 72,
 };
 
 const skillCategories = {
-  'Languages': ['HTML 5', 'CSS 3', 'JavaScript', 'TypeScript'],
-  'Frameworks & Libraries': ['React JS', 'Next JS', 'Redux Toolkit', 'Tailwind CSS', 'Three JS'],
-  'Tools & Platforms': ['Node JS', 'Git', 'Figma', 'Stripe'],
+  'Languages': ['TypeScript', 'JavaScript', 'Python', 'HTML 5', 'CSS 3'],
+  'Frameworks & Libraries': ['React JS', 'Next JS', 'React Native', 'Redux Toolkit', 'Tailwind CSS', 'Three JS'],
+  'Backend & Data': ['FastAPI', 'PostgreSQL', 'Node JS'],
+  'Tools & Platforms': ['Git', 'Figma', 'Stripe'],
 };
 
 const SkillBar = ({ name, level, delay }) => {

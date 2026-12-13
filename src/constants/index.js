@@ -45,6 +45,11 @@ import {
   chandan,
   amit,
   ravi2,
+  python,
+  fastapi,
+  postgresql,
+  unbottledWeb,
+  unbottledApp,
 } from '../assets';
 
 // ===== Centralized Social Links =====
@@ -53,8 +58,7 @@ export const socialLinks = {
   linkedin: 'https://www.linkedin.com/in/ravikumar2901/',
   instagram: 'https://www.instagram.com/myself.ravikumar/',
   resume: '/Ravi_Kumar_Resume.docx',
-  resumeView:
-    'https://docs.google.com/document/d/1C7W7G2b_BlVTAj70Ml0N5KHkuvIbyi8c/edit',
+  resumeView: '/Ravi_Kumar_Resume.docx',
 };
 
 export const navLinks = [
@@ -78,20 +82,20 @@ export const navLinks = [
 
 const services = [
   {
-    title: 'Frontend Developer',
+    title: 'AI Product Engineer',
+    icon: backend,
+  },
+  {
+    title: 'Full-Stack Developer',
     icon: web,
   },
   {
-    title: 'React Specialist',
+    title: 'React Native Mobile',
     icon: mobile,
   },
   {
-    title: 'UI/UX Enthusiast',
+    title: 'Product & UX Minded',
     icon: creator,
-  },
-  {
-    title: 'AI Integration',
-    icon: backend,
   },
 ];
 
@@ -142,6 +146,22 @@ const technologies = [
     icon: javascript,
   },
   {
+    name: 'React Native',
+    icon: reactjs,
+  },
+  {
+    name: 'Python',
+    icon: python,
+  },
+  {
+    name: 'FastAPI',
+    icon: fastapi,
+  },
+  {
+    name: 'PostgreSQL',
+    icon: postgresql,
+  },
+  {
     name: 'Node JS',
     icon: nodejs,
   },
@@ -161,27 +181,27 @@ const technologies = [
 
 const experiences = [
   {
-    title: 'Frontend Developer',
+    title: 'Software Developer',
     company_name: 'Deloitte USI',
     icon: deloitte,
     iconBg: '#E6DEDD',
     date: 'Mar 2025 - Present',
     points: [
-      'Deployed across 3+ enterprise projects delivering end-to-end UI implementation for high-impact client engagements.',
-      'Built an Agentic Data Modernization Platform from scratch, enabling AI-driven data transformation workflows for the organization.',
-      'Developed an Agentic Pipeline with human-in-the-loop capabilities for an intelligent Email Analyzer, streamlining automated decision-making.',
-      'Engineered complex form features with seamless backend API integrations, improving data collection efficiency across Vision-to-Value projects.',
+      'Delivering React, Next.js and TypeScript applications for multiple Fortune 500 US enterprise clients across energy, healthcare, industrial manufacturing and heavy equipment.',
+      'Built an Agentic Data Modernization Platform from the ground up for an energy-sector client, including a human-in-the-loop email workflow, AI-powered product recommendations and dynamic form-based UIs.',
+      'Built a Quote & Order frontend for a global industrial manufacturer with Okta SSO and role-based access control (NextAuth v5), plus worklist inbox, SLA and queue dashboards.',
+      'Shipped a React 19 + TypeScript Agentic Modernization Platform for a Fortune 500 healthcare payer (Phase 1 delivered), and KPI dashboards and CI/CD quality fixes in Azure DevOps for a national health insurer.',
     ],
   },
   {
-    title: 'Frontend Developer',
+    title: 'Software Engineer II',
     company_name: 'Nextiva (Product-Based Startup)',
     icon: nextiva,
     iconBg: '#FFFFFF',
     date: 'Dec 2024 - Feb 2025',
     points: [
-      'Developed and shipped multiple user interface features, directly enhancing product usability and user experience.',
-      'Identified and resolved critical UI bugs, ensuring a polished and seamless interface across the platform.',
+      'Developed and enhanced responsive UI features with React, TypeScript and Material UI, improving product usability.',
+      'Investigated and resolved frontend issues, improving application stability and interface consistency.',
     ],
   },
   {
@@ -191,7 +211,7 @@ const experiences = [
     iconBg: '#383E56',
     date: 'Jul 2020 - Oct 2024',
     points: [
-      'Spearheaded the development of an AI-powered Google Chrome extension, featured and verified on the Chrome Web Store, achieving a 4.7/5 rating. Empowered 1000+ societies and 100,000+ students to autofill job applications with a single click.',
+      'Spearheaded the development of an AI-powered Google Chrome extension, featured and verified on the Chrome Web Store, achieving a 4.7/5 rating. Used by 100+ universities and societies and 100,000+ students to autofill job applications with a single click.',
       'Orchestrated critical bug fixes and AI-powered features, tripling the user base and positioning Huzzle as the leading career platform with over 80,000 jobs for graduates.',
       'Developed highly reusable UI components, improving scalability and maintainability. Enhanced platform usability for society managers, recruiters, and graduates, resulting in 4X growth in job postings.',
       'Collaborated with cross-functional Agile teams, optimizing product performance and increasing speed and efficiency. Focused on accessibility and inclusive design, driving higher user engagement.',
@@ -199,7 +219,7 @@ const experiences = [
     ],
   },
   {
-    title: 'Assistant Engineer (Sub Divisional Officer)',
+    title: 'Assistant Engineer',
     company_name: 'Road Construction Department, Govt. of Bihar',
     icon: rcd,
     iconBg: '#383E56',
@@ -243,6 +263,36 @@ const testimonials = [
 ];
 
 const projects = [
+  {
+    name: 'Unbottled — Counseling Platform',
+    featured: true,
+    category: 'Production Products',
+    description:
+      'Built end-to-end for a friend\'s startup; live and revenue-generating. Next.js 16 / React 19 on Vercel with an async FastAPI + PostgreSQL backend on Railway: 230+ REST endpoints, Razorpay payments and subscriptions, automated commission payroll, WhatsApp / masked-calling / push notifications, and 1,500+ automated tests in CI.',
+    tags: [
+      { name: 'nextjs', color: 'blue-text-gradient' },
+      { name: 'fastapi', color: 'green-text-gradient' },
+      { name: 'postgresql', color: 'pink-text-gradient' },
+      { name: 'razorpay', color: 'blue-text-gradient' },
+    ],
+    image: unbottledWeb,
+    build_link: 'https://www.unbottled.co.in/',
+  },
+  {
+    name: 'Unbottled Premium — Mobile App',
+    featured: true,
+    category: 'Production Products',
+    description:
+      'React Native (Expo) counseling app for the same startup, live on Google Play and the App Store. Real-time wallet-metered billing, PPP pricing across 81 countries, 100ms video/voice, a Firebase backend secured with App Check, EAS release pipelines and a 75%+ enforced test-coverage gate.',
+    tags: [
+      { name: 'react-native', color: 'blue-text-gradient' },
+      { name: 'expo', color: 'green-text-gradient' },
+      { name: 'firebase', color: 'pink-text-gradient' },
+      { name: 'typescript', color: 'blue-text-gradient' },
+    ],
+    image: unbottledApp,
+    build_link: 'https://unbottled.net/',
+  },
   {
     name: 'React Dashboard',
     featured: true,

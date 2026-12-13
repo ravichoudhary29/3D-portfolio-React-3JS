@@ -92,17 +92,17 @@ const About = () => {
           variants={fadeIn('', '', 0.1, 1)}
           className="text-text-secondary text-[17px] leading-[30px]"
         >
-          I'm Ravi Kumar, a Frontend Developer with over 7+ years of experience
-          in building responsive and high-performance web applications. My
-          expertise lies in leveraging technologies such as React, Next.js,
-          TypeScript, JavaScript, and Node.js, alongside UI-focused tools like
-          Tailwind CSS, SASS, and Material UI. Currently at Deloitte USI, I'm
-          building enterprise-grade Agentic AI platforms. Previously, I spent
-          4+ years at Huzzle (London) developing an AI-powered Chrome extension
-          that achieved a 4.7/5 rating and empowered 100,000+ students to
-          autofill job applications. I am passionate about creating accessible
-          and inclusive digital solutions while delivering impactful user
-          experiences in Agile environments.
+          I'm Ravi Kumar, an AI Product Engineer and Full-Stack Developer with
+          6+ years of software experience (8+ years total). At Deloitte USI I
+          build agentic AI platforms for Fortune 500 clients, including
+          human-in-the-loop workflows and AI-powered recommendations, using
+          React, Next.js, TypeScript, Python and FastAPI. Before that I spent
+          4+ years at Huzzle (London, remote) leading an AI-powered Chrome
+          extension that helps 100,000+ students autofill job applications
+          (4.7/5 on the Chrome Web Store). Outside work I built Unbottled for a
+          friend's startup, a live, revenue-generating counseling platform and
+          React Native app, end to end: payments, notifications, CI/CD and
+          1,500+ automated tests.
         </motion.p>
       </div>
 
