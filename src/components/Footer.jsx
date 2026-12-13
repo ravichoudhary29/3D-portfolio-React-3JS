@@ -26,7 +26,7 @@ const Footer = () => {
           <div className="flex flex-col items-center sm:items-start">
             <p className="text-text-primary font-bold text-xl">Ravi Kumar</p>
             <p className="text-text-secondary text-sm mt-2 max-w-[220px] text-center sm:text-left">
-              Frontend Developer crafting high-performance web experiences with modern technologies.
+              AI Product Engineer building agentic AI products and full-stack web and mobile apps.
             </p>
             <div className="flex gap-4 mt-5">
               <a

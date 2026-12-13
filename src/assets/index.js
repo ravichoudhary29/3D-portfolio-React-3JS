@@ -38,6 +38,11 @@ import typescript from './tech/typescript.png'
 import threejs from './tech/threejs.svg'
 import next from './tech/next.png'
 import stripe from './tech/stripe.png'
+import python from './tech/python.svg'
+import fastapi from './tech/fastapi.svg'
+import postgresql from './tech/postgresql.svg'
+import unbottledWeb from './unbottled-web.png'
+import unbottledApp from './unbottled-app.png'
 
 import meta from './company/meta.png'
 import shopify from './company/shopify.png'
@@ -54,6 +59,11 @@ import rcd from './rcd.jpg'
 import dashboard from './dashboard.png'
 
 export {
+    python,
+    fastapi,
+    postgresql,
+    unbottledWeb,
+    unbottledApp,
     // sass,
     ecommerce,
     build,

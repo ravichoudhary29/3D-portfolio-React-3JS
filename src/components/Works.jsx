@@ -73,6 +73,7 @@ const ProjectCard = ({
             </span>
           )}
           <div className="absolute top-3 left-3 flex gap-2">
+            {source_code_link_github && (
             <button
               onClick={() => window.open(source_code_link_github, '_blank')}
               className="bg-white/90 dark:bg-black/60 w-9 h-9 rounded-full flex justify-center items-center cursor-pointer shadow-md hover:scale-110 transition-transform backdrop-blur-sm"
@@ -80,6 +81,7 @@ const ProjectCard = ({
             >
               <img src={github} alt="" className="w-4 h-4 object-scale-down" />
             </button>
+            )}
             <button
               onClick={() => window.open(build_link, '_blank')}
               className="bg-white/90 dark:bg-black/60 w-9 h-9 rounded-full flex justify-center items-center cursor-pointer shadow-md hover:scale-110 transition-transform backdrop-blur-sm"
@@ -116,7 +118,7 @@ const ProjectCard = ({
 };
 
 const Works = () => {
-  const allCategories = ['All', 'Featured React/React-Native Projects', 'Top Tech Clones', 'Vanilla JS Projects'];
+  const allCategories = ['All', 'Production Products', 'Featured React/React-Native Projects', 'Top Tech Clones', 'Vanilla JS Projects'];
   const [activeCategory, setActiveCategory] = useState('All');
 
   const filteredProjects = activeCategory === 'All'
